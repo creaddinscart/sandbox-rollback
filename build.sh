@@ -85,7 +85,7 @@ FORGE_STAGE="$BUILD/forge-stage"
 rm -rf "$FORGE_STAGE"
 cp -R "$CLASSES" "$FORGE_STAGE"
 rm -f "$FORGE_STAGE/fabric.mod.json"
-rm -rf "$FORGE_STAGE/pub/sandboxrollback/fabric"
+rm -rf "$FORGE_STAGE/team/shit/sandboxrollback/fabric"
 printf 'Manifest-Version: 1.0\nMixinConfigs: sandboxrollback.mixins.json\n\n' > "$BUILD/forge-manifest.mf"
 
 FORGE_JAR="$BUILD/libs/sandbox-rollback-forge-$VERSION.jar"

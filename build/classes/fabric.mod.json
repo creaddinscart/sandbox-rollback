@@ -8,7 +8,7 @@
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
-    "main": ["pub.sandboxrollback.fabric.FabricEntry"]
+    "main": ["team.shit.sandboxrollback.fabric.FabricEntry"]
   },
   "mixins": ["sandboxrollback.mixins.json"],
   "depends": {

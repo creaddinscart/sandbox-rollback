@@ -1,7 +1,10 @@
 # Sandbox Rollback
 
 <p align="center">
-  <img src="assets/logo.png" alt="Sandbox Rollback logo" width="720">
+  <img src="assets/logo.png" alt="Sandbox Rollback banner logo" width="720">
+</p>
+<p align="center">
+  <img src="assets/icon.png" alt="Sandbox Rollback square icon" width="128">
 </p>
 
 **Build it. Break it. Rewind it.**
@@ -303,7 +306,7 @@ five versions during the build.
 sandbox-rollback/
   assets/                     logo.png, icon.png, icon_64.png
   tools/make_icon.py          pixel-art logo generator
-  src/main/java/pub/sandboxrollback/
+  src/main/java/team/shit/sandboxrollback/
     RollbackEngine.java       timeline, checkpoints, scope, rewind orchestration
     Journal.java              append-only gzip change log + CRC32 + pruning
     StateBridge.java          version-tolerant NBT/block/entity/player codec
@@ -383,3 +386,14 @@ Verification performed for this release:
   version is still recommended before publishing.
 * If you want a **NeoForge** jar instead of Forge, or ten strictly per-version
   jars instead of two universal jars, that is a separate build configuration.
+
+---
+
+## 15. License
+
+Released under the MIT License — see [LICENSE](LICENSE). The same license is
+bundled inside both jars at `META-INF/LICENSE`.
+
+Additional topic-focused documentation lives in [`docs/`](docs/), including
+[about-this-mod.md](docs/about-this-mod.md), [commands.md](docs/commands.md)
+and [LICENSE.md](docs/LICENSE.md).
