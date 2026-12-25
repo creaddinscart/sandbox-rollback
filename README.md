@@ -17,7 +17,9 @@ save.
 | | |
 | --- | --- |
 | **Status** | Version 1.0.0 — built and compiled against all five supported versions |
+| **Project** | `sandbox-rollback` |
 | **Mod ID** | `sandboxrollback` |
+| **Website** | https://shit.team |
 | **Minecraft** | 26.4.1, 26.4, 26.3, 26.2, 26.1 |
 | **Deliverables** | 2 jars: `sandbox-rollback-fabric-1.0.0.jar` and `sandbox-rollback-forge-1.0.0.jar` |
 | **Java** | 25 or newer (required by all 26.x releases) |

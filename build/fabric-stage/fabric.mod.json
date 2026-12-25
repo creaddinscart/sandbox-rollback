@@ -5,6 +5,7 @@
   "name": "Sandbox Rollback",
   "description": "Singleplayer time rewind. Save named checkpoints, rewind by seconds, or jump back to seconds before your last death.",
   "authors": ["SHITP STUDIO"],
+  "homepage": "https://shit.team",
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
